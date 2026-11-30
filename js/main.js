@@ -1808,6 +1808,16 @@ const gamesData = [
     difficulty: 3,
     tags: ["Shooter", "Arena", "Multiplayer"],
     description: 'Gats.io is a tactical arena-based shooter where players select weapons and armor to defeat opponents, using earned points to unlock from over 21,600 class and perk combinations.'
+    },
+    {
+    id: 'pokebonk',
+    name: 'PokéBonk',
+    icon: '⚡',
+    iconColor: '#FFD700',
+    guideCount: 1,
+    difficulty: 3,
+    tags: ["Survivor", "Roguelite", "3D", "Pokemon"],
+    description: 'Free unofficial 3D Pokémon survivor fan game that runs in the browser. Pick a Kanto starter, survive the horde, build with level-up cards and catch all 151 Pokémon.'
     }
 ];
 
@@ -3690,6 +3700,18 @@ const guidesData = [
         difficulty: 3,
         readTime: '8 min',
         excerpt: 'Listen up. You think throwing darts at the 21,600 class and perk combinations makes you a Gats.io god? You are wrong. I ...'
+    },
+    {
+        id: 'pokebonk-guide',
+        title: 'PokéBonk Guide 2026: Starters, Level-Up Cards & Catching All 151',
+        game: 'PokéBonk',
+        gameId: 'pokebonk',
+        date: '2026-11-30',
+        url: 'pokebonk-guide',
+        image: 'pokebonk',
+        difficulty: 3,
+        readTime: '12 min',
+        excerpt: 'Complete PokéBonk guide: which starter to pick, how level-up cards actually work, type matchup math, the two-step catch system and the settings that keep a browser 3D game playable.'
     }
 ];
 
