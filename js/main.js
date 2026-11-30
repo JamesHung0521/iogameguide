@@ -3339,19 +3339,6 @@ const guidesData = [
     },
 
 {
-        id: 'basketballmoomoo-io-guide',
-        title: 'BasketballMoomoo.io: 5 Fatal Mistakes Killing Your Runs (And How to Fix Them)',
-        game: 'BasketballMoomoo.io',
-        gameId: 'basketballmoomoo-io',
-        date: '2026-08-14',
-        url: 'basketballmoomoo-io-guide',
-        image: 'basketballmoomoo-io',
-        difficulty: 3,
-        readTime: '8 min',
-        excerpt: 'You keep getting robbed blind and watching your score flatline because you play like a total casual. I have over two tho...'
-    },
-
-{
         id: 'castlesiege-io-guide',
         title: 'Castlesiege.io: Every Upgrade Build Strategies Ranked — Which One Actually Wins?',
         game: 'Castlesiege.io',
