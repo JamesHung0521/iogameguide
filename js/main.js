@@ -1818,6 +1818,16 @@ const gamesData = [
     difficulty: 3,
     tags: ["Survivor", "Roguelite", "3D", "Pokemon"],
     description: 'Free unofficial 3D Pokémon survivor fan game that runs in the browser. Pick a Kanto starter, survive the horde, build with level-up cards and catch all 151 Pokémon.'
+    },
+    {
+    id: 'kanto-tactics',
+    name: 'Kanto Tactics',
+    icon: '🎴',
+    iconColor: '#8B5CF6',
+    guideCount: 1,
+    difficulty: 4,
+    tags: ["Auto Battler", "Strategy", "Pokemon", "TFT"],
+    description: 'Free browser autobattler by Einoow. Buy Kanto Pokémon from a five-slot shop, merge three copies into a star-up, stack type synergies and let the board fight for you.'
     }
 ];
 
@@ -3699,6 +3709,18 @@ const guidesData = [
         difficulty: 3,
         readTime: '12 min',
         excerpt: 'Complete PokéBonk guide: which starter to pick, how level-up cards actually work, type matchup math, the two-step catch system and the settings that keep a browser 3D game playable.'
+    },
+    {
+        id: 'kanto-tactics-guide',
+        title: 'Kanto Tactics Guide 2026: Best Comps, Items & Type Synergies',
+        game: 'Kanto Tactics',
+        gameId: 'kanto-tactics',
+        date: '2026-12-08',
+        url: 'kanto-tactics-guide',
+        image: 'kanto-tactics',
+        difficulty: 4,
+        readTime: '14 min',
+        excerpt: 'Complete Kanto Tactics guide: gold and interest maths, all 15 item recipes, the type synergies that carry ranked, the top comps from 167,022 ranked seats, and the four campaign fights that end most runs.'
     }
 ];
 
