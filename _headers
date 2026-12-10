@@ -1,6 +1,0 @@
-# Cloudflare Pages custom headers
-# ad-config.js is a kill switch for ad scripts — it must never be cached long,
-# otherwise a bad ad tag stays live in visitors' browsers for hours after a fix.
-
-/js/ad-config.js
-  Cache-Control: no-cache, must-revalidate
