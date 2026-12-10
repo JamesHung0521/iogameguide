@@ -1,7 +1,9 @@
 // Ad Configuration - Central Switch
-// Monetag re-enabled (2026-10-08): Push, Vignette, In-Page Push.
-// Google AdSense remains disabled.
+// 2026-12-10: Vignette disabled globally — n6wxm.com redirect domain was unreachable
+// for CN visitors, causing PR_CONNECT_RESET_ERROR on first page load.
+// Push + In-Page Push remain active.
 window.AD_CONFIG = {
-    monetag: true,   // Monetag ads (Push, Vignette, In-Page Push) - restored 2026-10-08
-    adsense: false   // Google AdSense (enable after approval)
+    monetag: true,    // Monetag master switch (Push + In-Page Push)
+    vignette: false,  // Vignette banner (n6wxm.com) — disabled 2026-12-10, redirect errors
+    adsense: false    // Google AdSense (enable after approval)
 };
