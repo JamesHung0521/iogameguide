@@ -1828,6 +1828,16 @@ const gamesData = [
     difficulty: 4,
     tags: ["Auto Battler", "Strategy", "Pokemon", "TFT"],
     description: 'Free browser autobattler by Einoow. Buy Kanto Pokémon from a five-slot shop, merge three copies into a star-up, stack type synergies and let the board fight for you.'
+    },
+    {
+    id: 'conquest-io',
+    name: 'Conquest.io',
+    icon: '⚔️',
+    iconColor: '#DAA520',
+    guideCount: 1,
+    difficulty: 3,
+    tags: ["strategy", "rts", "territory"],
+    description: 'A real-time strategy game where you click neighboring countries to send troops across shared borders to conquer territory, while managing an economy slider that trades troops for gold.'
     }
 ];
 
@@ -3721,6 +3731,18 @@ const guidesData = [
         difficulty: 4,
         readTime: '14 min',
         excerpt: 'Complete Kanto Tactics guide: gold and interest maths, all 15 item recipes, the type synergies that carry ranked, the top comps from 167,022 ranked seats, and the four campaign fights that end most runs.'
+    },
+    {
+        id: 'conquest-io-guide',
+        title: 'Conquest.io: Every Conquest.io Play Styles Ranked — Which One Actually Wins?',
+        game: 'Conquest.io',
+        gameId: 'conquest-io',
+        date: '2026-12-20',
+        url: 'conquest-io-guide',
+        image: 'conquest-io',
+        difficulty: 3,
+        readTime: '8 min',
+        excerpt: 'Everyone argues about the best way to play Conquest.io. Some say you need to rush the map in the first thirty seconds, w...'
     }
 ];
 
