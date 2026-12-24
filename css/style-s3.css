@@ -1,6 +1,4 @@
 /* style-s3.css — Table+Grid layout for Script 3 (Ranked Comparison) */
-
-/* === Comparison Table === */
 .comparison-table {
     width: 100%;
     border-collapse: collapse;
@@ -30,9 +28,7 @@
 .comparison-table tbody tr:hover td {
     background: rgba(139, 92, 246, 0.04);
 }
-.comparison-table tbody tr:last-child td {
-    border-bottom: none;
-}
+.comparison-table tbody tr:last-child td { border-bottom: none; }
 .rank-cell { font-weight: 700; font-size: 1rem; width: 50px; }
 .rank-1 { color: #fbbf24; }
 .rank-2 { color: #c0c0c0; }
@@ -41,8 +37,6 @@
 .rank-5 { color: #6b7280; }
 .rank-6 { color: #6b7280; }
 .name-cell { color: #e4e4e7; font-weight: 600; }
-
-/* === Contender Grid === */
 .contender-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -65,9 +59,7 @@
 .contender-card::before {
     content: '';
     position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
+    top: 0; left: 0; right: 0;
     height: 4px;
 }
 .contender-card[data-rank="1"]::before { background: #fbbf24; }
@@ -113,8 +105,6 @@
     margin-top: 8px;
     line-height: 1.5;
 }
-
-/* === Progress Bar Ranking === */
 .bar-ranking { margin: 20px 0; }
 .bar-item { margin-bottom: 14px; }
 .bar-label {
@@ -139,8 +129,6 @@
     border-radius: 5px;
     transition: width 0.6s ease;
 }
-
-/* === Recommend Boxes === */
 .recommend-box {
     background: rgba(139, 92, 246, 0.06);
     border-left: 4px solid #8b5cf6;
@@ -167,8 +155,6 @@
     color: #9ca3af;
     line-height: 1.6;
 }
-
-/* === Ad Slots === */
 .ad-slot-post-table {
     margin: 20px 0;
     min-height: 90px;
@@ -190,8 +176,6 @@
     border-radius: 8px;
     border: 1px dashed rgba(255, 255, 255, 0.06);
 }
-
-/* === Bottom Line Callout === */
 .bottom-line-box {
     background: rgba(139, 92, 246, 0.08);
     border: 1px solid rgba(139, 92, 246, 0.25);
@@ -211,8 +195,6 @@
     line-height: 1.7;
     margin: 0;
 }
-
-/* === Responsive === */
 @media (max-width: 768px) {
     .comparison-table { font-size: 0.78rem; }
     .comparison-table thead th { padding: 8px 10px; font-size: 0.72rem; }
