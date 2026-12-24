@@ -1848,6 +1848,16 @@ const gamesData = [
     difficulty: 3,
     tags: ["tower-defense", "strategy", "pokemon-fan-game", "browser-game", "free-to-play"],
     description: 'HTML5 tower defense browser game with 9 unique routes and 100 waves of increasingly challenging enemies. Place and upgrade towers strategically to defend against waves of foes. Developed by Khyra, released December 2025.'
+    },
+    {
+    id: 'pokepath-td',
+    name: 'PokéPath TD',
+    icon: '🏰',
+    iconColor: '#7c3aed',
+    guideCount: 1,
+    difficulty: 3,
+    tags: ["tower-defense", "strategy", "pokemon-fan-game", "browser-game", "free-to-play"],
+    description: 'HTML5 tower defense browser game with 9 unique routes and 100 waves of increasingly challenging enemies. Place and upgrade towers strategically to defend against waves of foes. Developed by Khyra, released December 2025.'
     }
 ];
 
@@ -3765,6 +3775,18 @@ const guidesData = [
         difficulty: 3,
         readTime: '8 min',
         excerpt: 'What is up, TD fans! Welcome back to the channel. Today we are diving into PokéPath TD, the new HTML5 browser banger fro...'
+    },
+    {
+        id: 'pokepath-td-guide',
+        title: 'PokéPath TD: Every Early-Game Carry Units Ranked — Which One Actually Wins?',
+        game: 'PokéPath TD',
+        gameId: 'pokepath-td',
+        date: '2026-12-24',
+        url: 'pokepath-td-guide',
+        image: 'pokepath-td',
+        difficulty: 3,
+        readTime: '8 min',
+        excerpt: 'What is up, TD fans! Welcome back to the channel. Today we are diving deep into PokéPath TD. With 100 waves and 9 unique...'
     }
 ];
 
