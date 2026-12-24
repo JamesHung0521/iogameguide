@@ -1828,36 +1828,6 @@ const gamesData = [
     difficulty: 4,
     tags: ["Auto Battler", "Strategy", "Pokemon", "TFT"],
     description: 'Free browser autobattler by Einoow. Buy Kanto Pokémon from a five-slot shop, merge three copies into a star-up, stack type synergies and let the board fight for you.'
-    },
-    {
-    id: 'conquest-io',
-    name: 'Conquest.io',
-    icon: '⚔️',
-    iconColor: '#DAA520',
-    guideCount: 1,
-    difficulty: 3,
-    tags: ["strategy", "rts", "territory"],
-    description: 'A real-time strategy game where you click neighboring countries to send troops across shared borders to conquer territory, while managing an economy slider that trades troops for gold.'
-    },
-    {
-    id: 'pokepath-td',
-    name: 'PokéPath TD',
-    icon: '🏰',
-    iconColor: '#7c3aed',
-    guideCount: 1,
-    difficulty: 3,
-    tags: ["tower-defense", "strategy", "pokemon-fan-game", "browser-game", "free-to-play"],
-    description: 'HTML5 tower defense browser game with 9 unique routes and 100 waves of increasingly challenging enemies. Place and upgrade towers strategically to defend against waves of foes. Developed by Khyra, released December 2025.'
-    },
-    {
-    id: 'pokepath-td',
-    name: 'PokéPath TD',
-    icon: '🏰',
-    iconColor: '#7c3aed',
-    guideCount: 1,
-    difficulty: 3,
-    tags: ["tower-defense", "strategy", "pokemon-fan-game", "browser-game", "free-to-play"],
-    description: 'HTML5 tower defense browser game with 9 unique routes and 100 waves of increasingly challenging enemies. Place and upgrade towers strategically to defend against waves of foes. Developed by Khyra, released December 2025.'
     }
 ];
 
@@ -3753,40 +3723,16 @@ const guidesData = [
         excerpt: 'Complete Kanto Tactics guide: gold and interest maths, all 15 item recipes, the type synergies that carry ranked, the top comps from 167,022 ranked seats, and the four campaign fights that end most runs.'
     },
     {
-        id: 'conquest-io-guide',
-        title: 'Conquest.io: Every Conquest.io Play Styles Ranked — Which One Actually Wins?',
-        game: 'Conquest.io',
-        gameId: 'conquest-io',
-        date: '2026-12-20',
-        url: 'conquest-io-guide',
-        image: 'conquest-io',
-        difficulty: 3,
-        readTime: '8 min',
-        excerpt: 'Everyone argues about the best way to play Conquest.io. Some say you need to rush the map in the first thirty seconds, w...'
-    },
-    {
-        id: 'pokepath-td-guide',
-        title: 'PokéPath TD: Every Starter Pokémon & Tactics Ranked — Which One Actually Wins?',
-        game: 'PokéPath TD',
-        gameId: 'pokepath-td',
+        id: 'pokemon-arena-z-guide',
+        title: 'Pokémon Arena Z Guide 2026: Team Building, Shiny Hunting & Mega Evolution',
+        game: 'Pokémon Arena Z',
+        gameId: 'pokemon-arena-z',
         date: '2026-12-24',
-        url: 'pokepath-td-guide',
-        image: 'pokepath-td',
+        url: 'pokemon-arena-z-guide',
+        image: 'pokemon-arena-z',
         difficulty: 3,
-        readTime: '8 min',
-        excerpt: 'What is up, TD fans! Welcome back to the channel. Today we are diving into PokéPath TD, the new HTML5 browser banger fro...'
-    },
-    {
-        id: 'pokepath-td-guide',
-        title: 'PokéPath TD: Every Early-Game Carry Units Ranked — Which One Actually Wins?',
-        game: 'PokéPath TD',
-        gameId: 'pokepath-td',
-        date: '2026-12-24',
-        url: 'pokepath-td-guide',
-        image: 'pokepath-td',
-        difficulty: 3,
-        readTime: '8 min',
-        excerpt: 'What is up, TD fans! Welcome back to the channel. Today we are diving deep into PokéPath TD. With 100 waves and 9 unique...'
+        readTime: '10 min',
+        excerpt: 'Complete Pokémon Arena Z guide: 2V2 team strategies, 75 regional challenges walkthrough, shiny hunting tips, mega evolution mechanics, and Friday legendary rotation schedule.'
     }
 ];
 
