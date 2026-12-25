@@ -1828,6 +1828,26 @@ const gamesData = [
     difficulty: 4,
     tags: ["Auto Battler", "Strategy", "Pokemon", "TFT"],
     description: 'Free browser autobattler by Einoow. Buy Kanto Pokémon from a five-slot shop, merge three copies into a star-up, stack type synergies and let the board fight for you.'
+    },
+    {
+    id: 'pokepath-td',
+    name: 'PokéPath TD',
+    icon: '🛡️',
+    iconColor: '#4CAF50',
+    guideCount: 1,
+    difficulty: 3,
+    tags: ["Tower Defense", "Strategy", "Pokemon", "HTML5"],
+    description: 'Free browser Pokémon tower defense by Khydra. Nine routes with 100 waves each, terrain-based tower placement, team evolution and held-item builds.'
+    },
+    {
+    id: 'pokemon-arena-z',
+    name: 'Pokémon Arena Z',
+    icon: '🎮',
+    iconColor: '#E74C3C',
+    guideCount: 1,
+    difficulty: 3,
+    tags: ["Turn-Based", "Strategy", "Pokemon", "HTML5"],
+    description: 'Pixel-art Pokémon battle game on Bilibili TOY with 2V2 doubles, 75 regional challenges, shiny hunting and mega evolution across five regions.'
     }
 ];
 
@@ -3733,6 +3753,18 @@ const guidesData = [
         difficulty: 3,
         readTime: '10 min',
         excerpt: 'Complete Pokémon Arena Z guide: 2V2 team strategies, 75 regional challenges walkthrough, shiny hunting tips, mega evolution mechanics, and Friday legendary rotation schedule.'
+    },
+    {
+        id: 'pokepath-td-guide',
+        title: 'PokéPath TD Guide 2026: Starter Tier List, Best Teams & Boss Strategies',
+        game: 'PokéPath TD',
+        gameId: 'pokepath-td',
+        date: '2026-12-24',
+        url: 'pokepath-td-guide',
+        image: 'pokepath-td',
+        difficulty: 3,
+        readTime: '12 min',
+        excerpt: 'Complete PokéPath TD guide: starter tier list, best team comps per route, held item pairings, boss strategies and progression tips for all nine 100-wave routes.'
     }
 ];
 
