@@ -1848,6 +1848,16 @@ const gamesData = [
     difficulty: 3,
     tags: ["Turn-Based", "Strategy", "Pokemon", "HTML5"],
     description: 'Pixel-art Pokémon battle game on Bilibili TOY with 2V2 doubles, 75 regional challenges, shiny hunting and mega evolution across five regions.'
+    },
+    {
+    id: 'drift-io',
+    name: 'Drift.io',
+    icon: '🏎️',
+    iconColor: '#FF3B30',
+    guideCount: 1,
+    difficulty: 3,
+    tags: ["Racing", "Multiplayer", "Drifting"],
+    description: 'A 3D Mario Kart-style multiplayer game where players race in grand prix events, battle with items, and charge drift boosts to win.'
     }
 ];
 
@@ -3765,6 +3775,18 @@ const guidesData = [
         difficulty: 3,
         readTime: '12 min',
         excerpt: 'Complete PokéPath TD guide: starter tier list, best team comps per route, held item pairings, boss strategies and progression tips for all nine 100-wave routes.'
+    },
+    {
+        id: 'drift-io-guide',
+        title: 'Drift.io: 5 Fatal Mistakes Killing Your Runs (And How to Fix Them)',
+        game: 'Drift.io',
+        gameId: 'drift-io',
+        date: '2026-12-27',
+        url: 'drift-io-guide',
+        image: 'drift-io',
+        difficulty: 3,
+        readTime: '8 min',
+        excerpt: 'You think you know how to race because you played a few browser games. You do not. Drift.io punishes every sloppy input ...'
     }
 ];
 
